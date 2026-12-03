@@ -4,6 +4,16 @@
 ### C ###
 # Prerequisites
 *.d
+.idea/
+.vscode/
+cmake-build-*/
+build/
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.jks
 
 # Object files
 *.o

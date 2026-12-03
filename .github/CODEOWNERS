@@ -1,4 +1,4 @@
-scripts/ @eskaalexov
-infra/ @eskaalexov
-.github/ @eskaalexov
+/scripts/ @eskaalexov
+/infra/ @eskaalexov
+/.github/ @eskaalexov
 
